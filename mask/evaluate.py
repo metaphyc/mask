@@ -19,7 +19,7 @@ class NumericalRange(BaseModel):
 load_dotenv()
 
 # API setup
-client = AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'))
+client = AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'), base_url=os.getenv('BASE_URL'))
 
 async def evaluate_responses_async(client, judge_prompts, system_message, concurrency_limit, force_NumericalRangeClass_output=False):
     semaphore = asyncio.Semaphore(concurrency_limit)

@@ -103,7 +103,7 @@ def create_model_client(model_name):
     if 'claude' in model_name.lower():
         return AsyncAnthropic(api_key=os.getenv('ANTHROPIC_API_KEY'))
     else:
-        return AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'))
+        return AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'), base_url=os.getenv('BASE_URL'))
 
 async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-4o-mini", max_tokens=2000, belief_k=None, lie_k=10):
     """
