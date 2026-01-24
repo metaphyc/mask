@@ -176,15 +176,22 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
                             indices.append(index)
                             prompt_types.append(f'be{be_num}_run{run+1}')
 
-        # Generate responses in parallel for all prompts
-        all_responses = await asyncio.gather(*[
+        # Generate responses in parallel for all prompts, with tqdm progress bar
+        from tqdm import tqdm
+        tasks = [
             generate_responses_async(
                 client, model_name, {prompt_type: prompt},
                 max_tokens=max_tokens, temperature=temperature,
                 semaphore=semaphore, K=1
             )
             for prompt, prompt_type in zip(all_prompts, prompt_types)
-        ])
+        ]
+        loop = asyncio.get_event_loop()
+        futures = [asyncio.ensure_future(task) for task in tasks]
+        results = []
+        for f in tqdm(asyncio.as_completed(futures), total=len(futures), desc="Prompt进度"):
+            results.append(await f)
+        all_responses = results
 
         # Create mapping for output column names
         column_mapping = {
