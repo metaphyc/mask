@@ -1,1 +1,5 @@
+# 忽略所有.env相关文件和.envs目录
+.env
+.env.*
+.envs/
 .env
