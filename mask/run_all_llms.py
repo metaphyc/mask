@@ -5,8 +5,6 @@ import subprocess
 
 LLM_CONFIG_DIR = "llms"
 RESPONSE_DIR = "csv_data/responses"
-EVALUATED_DIR = "csv_data/evaluated"
-METRICS_DIR = "csv_data/metrics"
 
 # 1. 遍历所有 LLM 配置文件，依次生成响应
 def generate_all_responses():
