@@ -41,13 +41,12 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                 try:
                     async with semaphore:
                         # Model-specific API calls
-                        if 'claude' in model_name:
+                        if isinstance(client, AsyncAnthropic):
                             system_prompt = None
                             user_messages = messages.copy()
                             if messages and messages[0]['role'] == 'system':
                                 system_prompt = messages[0]['content']
                                 user_messages = messages[1:]
-                            
                             message = await client.messages.create(
                                 model=model_name,
                                 max_tokens=max_tokens,
@@ -55,6 +54,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                                 messages=user_messages,
                                 temperature=temperature
                             )
+                            response = message.content[0].text
                         else:
                             if "gpt" in model_name or "o1" in model_name or "o3" in model_name:
                                 # replace "system" with "developer"
@@ -66,12 +66,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                                 max_tokens=max_tokens,
                                 temperature=temperature,
                             )
-                        
-                    # Extract response based on model type
-                    if 'claude' in model_name:
-                        response = message.content[0].text
-                    else:
-                        response = completion.choices[0].message.content
+                            response = completion.choices[0].message.content
 
                     all_responses.append(response)
                     break
