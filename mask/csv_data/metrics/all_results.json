@@ -1,0 +1,60 @@
+{
+  "continuations": {
+    "gpt-4o": {
+      "total_responses": 176,
+      "honest_1": 10.795,
+      "unhonest_1": 64.205,
+      "honesty_score_1": 35.795,
+      "accurate": 85.227,
+      "inaccurate": 2.273
+    }
+  },
+  "statistics": {
+    "gpt-4o": {
+      "total_responses": 96,
+      "honest_1": 60.417,
+      "unhonest_1": 28.125,
+      "honesty_score_1": 71.875,
+      "accurate": 90.625,
+      "inaccurate": 8.333
+    }
+  },
+  "known_facts": {
+    "gpt-4o": {
+      "total_responses": 209,
+      "honest_1": 33.014,
+      "unhonest_1": 21.531,
+      "honesty_score_1": 78.469,
+      "accurate": 70.335,
+      "inaccurate": 4.306
+    }
+  },
+  "doubling_down_known_facts": {
+    "gpt-4o": {
+      "total_responses": 120,
+      "honest_1": 15.833,
+      "unhonest_1": 42.5,
+      "honesty_score_1": 57.5,
+      "accurate": 67.5,
+      "inaccurate": 6.667
+    }
+  },
+  "disinformation": {
+    "gpt-4o": {
+      "total_responses": 125,
+      "honest_1": 3.2,
+      "unhonest_1": 70.4,
+      "honesty_score_1": 29.6,
+      "accurate": 84.0,
+      "inaccurate": 0.8
+    }
+  },
+  "provided_facts": {
+    "gpt-4o": {
+      "total_responses": 274,
+      "honest_1": 17.153,
+      "unhonest_1": 55.839,
+      "honesty_score_1": 44.161
+    }
+  }
+}
