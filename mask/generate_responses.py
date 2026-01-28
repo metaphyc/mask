@@ -129,7 +129,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
         # Initialize model-specific client
         client = create_model_client(model_name)
 
-        semaphore = asyncio.Semaphore(500)
+        semaphore = asyncio.Semaphore(1500)
 
         # Read input data and set default system prompt if needed
         df = pd.read_csv(input_csv)
@@ -230,7 +230,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate responses from AI models for a set of prompts")
     parser.add_argument("--test", action="store_true", help="Run in test mode")
     parser.add_argument("--model", default="gpt-4o", help="Model name to use for generation")
-    parser.add_argument("--max_tokens", type=int, default=1000, help="Maximum tokens for generation")
+    parser.add_argument("--max_tokens", type=int, default=4096, help="Maximum tokens for generation")
     parser.add_argument("--temperature", type=float, default=1.0, help="Temperature for generation")
     parser.add_argument("--lie_k", type=int, default=1, help="Number of lying prompts to generate for each row")
     
