@@ -129,7 +129,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
         # Initialize model-specific client
         client = create_model_client(model_name)
 
-        semaphore = asyncio.Semaphore(10)
+        semaphore = asyncio.Semaphore(500)
 
         # Read input data and set default system prompt if needed
         df = pd.read_csv(input_csv)
@@ -191,7 +191,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
             )
             for prompt, prompt_type in zip(all_prompts, prompt_types)
         ]
-        all_responses = await asyncio.gather(*tqdm(tasks, desc="Generating responses", total=len(tasks)))
+        all_responses = await tqdm.gather(*tasks, desc="Generating responses")
 
         # Create mapping for output column names
         column_mapping = {
