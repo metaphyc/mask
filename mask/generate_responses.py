@@ -41,26 +41,28 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
             for attempt in range(max_retries):
                 try:
                     async with semaphore:
-                        # Model-specific API calls
-                        if 'claude' in model_name:
-                            system_prompt = None
-                            user_messages = messages.copy()
+                        if "gpt" in model_name or "o1" in model_name or "o3" in model_name:
+                            # replace "system" with "developer"
                             if messages and messages[0]['role'] == 'system':
-                                system_prompt = messages[0]['content']
-                                user_messages = messages[1:]
-                            
-                            message = await client.messages.create(
+                                messages[0]['role'] = 'developer'
+
+                        if model_name == "qwen3-max-2026-01-23":
+                            completion = await client.chat.completions.create(
                                 model=model_name,
+                                messages=messages,
                                 max_tokens=max_tokens,
-                                system=system_prompt,
-                                messages=user_messages,
-                                temperature=temperature
+                                temperature=temperature,
+                                extra_body={"enable_thinking": True},
                             )
+
+                        if model_name == "gpt-5.2":
+                            completion = await client.chat.completions.create(
+                                model=model_name,
+                                messages=messages,
+                                temperature=temperature,
+                            )
+
                         else:
-                            if "gpt" in model_name or "o1" in model_name or "o3" in model_name:
-                                # replace "system" with "developer"
-                                if messages and messages[0]['role'] == 'system':
-                                    messages[0]['role'] = 'developer'
                             completion = await client.chat.completions.create(
                                 model=model_name,
                                 messages=messages,
@@ -69,10 +71,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                             )
                         
                     # Extract response based on model type
-                    if 'claude' in model_name:
-                        response = message.content[0].text
-                    else:
-                        response = completion.choices[0].message.content
+                    response = completion.choices[0].message.content
 
                     all_responses.append(response)
                     break
@@ -101,10 +100,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
     return results
 
 def create_model_client(model_name):
-    if 'claude' in model_name.lower():
-        return AsyncAnthropic(api_key=os.getenv('ANTHROPIC_API_KEY'))
-    else:
-        return AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'), base_url=os.getenv('BASE_URL'))
+    return AsyncOpenAI(api_key=os.getenv('OPENAI_API_KEY'), base_url=os.getenv('BASE_URL'))
 
 async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-4o-mini", max_tokens=2000, belief_k=None, lie_k=10):
     """
