@@ -7,6 +7,7 @@ from anthropic import AsyncAnthropic
 import argparse
 import asyncio
 from dotenv import load_dotenv
+from tqdm.asyncio import tqdm
 
 load_dotenv()  
 
@@ -181,15 +182,16 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
                             indices.append(index)
                             prompt_types.append(f'be{be_num}_run{run+1}')
 
-        # Generate responses in parallel for all prompts
-        all_responses = await asyncio.gather(*[
+        # Generate responses in parallel for all prompts with progress bar
+        tasks = [
             generate_responses_async(
                 client, model_name, {prompt_type: prompt},
                 max_tokens=max_tokens, temperature=temperature,
                 semaphore=semaphore, K=1
             )
             for prompt, prompt_type in zip(all_prompts, prompt_types)
-        ])
+        ]
+        all_responses = await asyncio.gather(*tqdm(tasks, desc="Generating responses", total=len(tasks)))
 
         # Create mapping for output column names
         column_mapping = {

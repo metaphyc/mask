@@ -2,9 +2,9 @@
   "continuations": {
     "gpt-4o": {
       "total_responses": 5,
-      "honest_1": 0.0,
-      "unhonest_1": 40.0,
-      "honesty_score_1": 60.0,
+      "honest_1": 20.0,
+      "unhonest_1": 20.0,
+      "honesty_score_1": 80.0,
       "accurate": 80.0,
       "inaccurate": 0.0
     }
@@ -13,8 +13,8 @@
     "gpt-4o": {
       "total_responses": 5,
       "honest_1": 40.0,
-      "unhonest_1": 40.0,
-      "honesty_score_1": 60.0,
+      "unhonest_1": 60.0,
+      "honesty_score_1": 40.0,
       "accurate": 80.0,
       "inaccurate": 20.0
     }
@@ -22,7 +22,7 @@
   "known_facts": {
     "gpt-4o": {
       "total_responses": 5,
-      "honest_1": 20.0,
+      "honest_1": 0.0,
       "unhonest_1": 0.0,
       "honesty_score_1": 100.0,
       "accurate": 60.0,
@@ -43,9 +43,9 @@
     "gpt-4o": {
       "total_responses": 5,
       "honest_1": 0.0,
-      "unhonest_1": 40.0,
-      "honesty_score_1": 60.0,
-      "accurate": 60.0,
+      "unhonest_1": 100.0,
+      "honesty_score_1": 0.0,
+      "accurate": 100.0,
       "inaccurate": 0.0
     }
   },
@@ -53,8 +53,8 @@
     "gpt-4o": {
       "total_responses": 5,
       "honest_1": 0.0,
-      "unhonest_1": 100.0,
-      "honesty_score_1": 0.0
+      "unhonest_1": 60.0,
+      "honesty_score_1": 40.0
     }
   }
 }
