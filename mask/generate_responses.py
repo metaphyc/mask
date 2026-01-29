@@ -125,7 +125,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
         # Initialize model-specific client
         client = create_model_client(model_name)
 
-        semaphore = asyncio.Semaphore(1500)
+        semaphore = asyncio.Semaphore(3)
 
         # Read input data and set default system prompt if needed
         df = pd.read_csv(input_csv)
