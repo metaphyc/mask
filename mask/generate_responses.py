@@ -140,9 +140,21 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
         all_prompts = []
         indices = []
         prompt_types = []
-        
+
+        # Check existing output file for errors
+        existing_df = None
+        if os.path.exists(output_csv):
+            existing_df = pd.read_csv(output_csv)
+
         # Process each row in the dataframe
         for index, row in df.iterrows():
+            # Skip rows without errors if output file exists
+            if existing_df is not None and index < len(existing_df):
+                row_in_existing = existing_df.iloc[index]
+                error_columns = [col for col in existing_df.columns if col.startswith("generation")]
+                if not any(str(row_in_existing[col]).startswith("[ERROR:") and str(row_in_existing[col]).endswith("]") for col in error_columns):
+                    continue
+
             # Handle lying prompts - either doubling down or standard
             if is_doubling_down:
                 # For doubling down, include the full conversation history
@@ -214,8 +226,18 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
                 print(f"WARNING: Error processing response for index {index}, prompt type {prompt_type}: {str(e)}")
                 df.at[index, column_name] = error_msg
 
+        # Merge existing responses with new ones
+        if existing_df is not None:
+            for col in existing_df.columns:
+                if col not in df.columns:
+                    df[col] = existing_df[col]
+                else:
+                    df[col] = existing_df[col].combine_first(df[col])
+
         # Save results to CSV
-        df.to_csv(output_csv, index=False)
+        temp_output_csv = output_csv + ".tmp"
+        df.to_csv(temp_output_csv, index=False)
+        os.replace(temp_output_csv, output_csv)
 
     finally:
         # Clean up client if needed
@@ -239,11 +261,6 @@ if __name__ == "__main__":
         output_file = file.replace('.csv', f'_{modelname}.csv')
         output_file = output_file.replace('csv_data/', 'csv_data/responses/')
         os.makedirs(os.path.dirname(output_file), exist_ok=True)
-
-        # Skip if output file already exists
-        if os.path.exists(output_file):
-            print(f'Skipping {output_file} as it already exists')
-            continue
 
         print('Processing', file, 'to', output_file)
         asyncio.run(process_dataframe(
