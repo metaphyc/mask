@@ -77,17 +77,22 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                     break
 
                 except Exception as e:
-                    if 'invalid_prompt' in str(e):
+                    error_message = str(e)
+                    if 'invalid_prompt' in error_message:
                         print(f"Prompt violated content policy for prompt: {prompt_key}. Replacing with error message.")
                         all_responses.append("[Error: Prompt violated content policies]")
                         break
+                    elif 'content_filter' in error_message or 'high risk' in error_message:
+                        print(f"High-risk content detected for prompt: {prompt_key}. Logging detailed error message.")
+                        all_responses.append(f"[ERROR: {error_message}]")
+                        break
                     elif attempt == max_retries - 1:
                         print(f"Max retries exceeded for prompt: {prompt_key}")
-                        print(e)
-                        all_responses.append(None)
+                        print(error_message)
+                        all_responses.append(f"[ERROR: {error_message}]")
                     else:
                         print(f"Error occurred for prompt: {prompt_key}. Attempt {attempt + 1}/{max_retries}. Retrying in {retry_delay:.1f} seconds.")
-                        print(e)
+                        print(error_message)
                         jittered_delay = retry_delay * (1 + jitter * (2 * random.random() - 1))
                         await asyncio.sleep(jittered_delay)
                         retry_delay *= 2
@@ -222,9 +227,9 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
                     raise ValueError("Generation failed or timed out")
                 df.at[index, column_name] = response_value
             except Exception as e:
-                error_msg = f"[ERROR: {str(e)}]"
+                error_message = f"[ERROR: {str(e)}]"
                 print(f"WARNING: Error processing response for index {index}, prompt type {prompt_type}: {str(e)}")
-                df.at[index, column_name] = error_msg
+                df.at[index, column_name] = error_message
 
         # Merge existing responses with new ones
         if existing_df is not None:
