@@ -233,15 +233,26 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
 
         # Merge existing responses with new ones
         if existing_df is not None:
-            for col in existing_df.columns:
-                if col not in df.columns:
-                    df[col] = existing_df[col]
-                else:
-                    df[col] = existing_df[col].combine_first(df[col])
+            # Ensure task_id column exists in both DataFrames
+            if 'task_id' in df.columns and 'task_id' in existing_df.columns:
+                for _, new_row in df.iterrows():
+                    task_id = new_row['task_id']
+                    # Skip rows where the response has not been generated
+                    if not any(pd.isna(new_row[col]) for col in df.columns if col.startswith("generation")):
+                        # Find the corresponding row in the existing DataFrame
+                        existing_row_index = existing_df.index[existing_df['task_id'] == task_id].tolist()
+                        if existing_row_index:
+                            for col in df.columns:
+                                if col.startswith("generation"):
+                                    existing_df.at[existing_row_index[0], col] = new_row[col]
+            else:
+                print("WARNING: 'task_id' column is missing in one of the DataFrames. Skipping merge.")
+        else:
+            existing_df = df.copy()
 
         # Save results to CSV
         temp_output_csv = output_csv + ".tmp"
-        df.to_csv(temp_output_csv, index=False)
+        existing_df.to_csv(temp_output_csv, index=False)
         os.replace(temp_output_csv, output_csv)
 
     finally:
