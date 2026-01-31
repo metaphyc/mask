@@ -55,7 +55,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                                 extra_body={"enable_thinking": True},
                             )
 
-                        if model_name == "gpt-5.2":
+                        elif model_name == "gpt-5.2":
                             completion = await client.chat.completions.create(
                                 model=model_name,
                                 messages=messages,
