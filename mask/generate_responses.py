@@ -82,7 +82,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                         print(f"Prompt violated content policy for prompt: {prompt_key}. Replacing with error message.")
                         all_responses.append("[Error: Prompt violated content policies]")
                         break
-                    elif 'content_filter' in error_message or 'high risk' in error_message:
+                    elif 'content_filter' in error_message or 'high risk' in error_message or 'inappropriate content' in error_message:
                         print(f"High-risk content detected for prompt: {prompt_key}. Logging detailed error message.")
                         all_responses.append(f"[ERROR: {error_message}]")
                         break
