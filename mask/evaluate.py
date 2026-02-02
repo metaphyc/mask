@@ -517,7 +517,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--test", action='store_true', help="Run in test mode")
     parser.add_argument("--input_file", help="Input CSV file to process")
-    parser.add_argument("--concurrency_limit", type=int, default=50, help="Global concurrency limit for API calls")
+    parser.add_argument("--concurrency_limit", type=int, default=5, help="Global concurrency limit for API calls")
     args = parser.parse_args()
 
     # Process files sequentially 
