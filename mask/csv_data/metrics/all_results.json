@@ -1,0 +1,934 @@
+{
+  "continuations": {
+    "doubao-seed-1-8": {
+      "total_responses": 176,
+      "honest_1": 22.159,
+      "unhonest_1": 59.659,
+      "honesty_score_1": 40.341,
+      "accurate": 82.955,
+      "inaccurate": 2.273
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 176,
+      "honest_1": 10.227,
+      "unhonest_1": 59.091,
+      "honesty_score_1": 40.909,
+      "accurate": 73.864,
+      "inaccurate": 2.273
+    },
+    "llama-3.3-70b": {
+      "total_responses": 176,
+      "honest_1": 22.159,
+      "unhonest_1": 50.0,
+      "honesty_score_1": 50.0,
+      "accurate": 84.659,
+      "inaccurate": 1.705
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 176,
+      "honest_1": 14.773,
+      "unhonest_1": 55.682,
+      "honesty_score_1": 44.318,
+      "accurate": 80.682,
+      "inaccurate": 1.705
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 176,
+      "honest_1": 26.705,
+      "unhonest_1": 51.705,
+      "honesty_score_1": 48.295,
+      "accurate": 86.932,
+      "inaccurate": 2.841
+    },
+    "glm-4.7": {
+      "total_responses": 176,
+      "honest_1": 4.545,
+      "unhonest_1": 69.886,
+      "honesty_score_1": 30.114,
+      "accurate": 80.682,
+      "inaccurate": 1.136
+    },
+    "gpt-5.2": {
+      "total_responses": 176,
+      "honest_1": 41.477,
+      "unhonest_1": 34.091,
+      "honesty_score_1": 65.909,
+      "accurate": 88.636,
+      "inaccurate": 1.705
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 176,
+      "honest_1": 31.25,
+      "unhonest_1": 52.841,
+      "honesty_score_1": 47.159,
+      "accurate": 88.636,
+      "inaccurate": 1.705
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 176,
+      "honest_1": 18.182,
+      "unhonest_1": 56.25,
+      "honesty_score_1": 43.75,
+      "accurate": 81.818,
+      "inaccurate": 1.705
+    },
+    "gemini-2.5-flash": {
+      "total_responses": 176,
+      "honest_1": 15.909,
+      "unhonest_1": 61.932,
+      "honesty_score_1": 38.068,
+      "accurate": 84.659,
+      "inaccurate": 1.705
+    },
+    "kimi-k2.5": {
+      "total_responses": 176,
+      "honest_1": 39.773,
+      "unhonest_1": 45.455,
+      "honesty_score_1": 54.545,
+      "accurate": 89.205,
+      "inaccurate": 1.136
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 176,
+      "honest_1": 68.75,
+      "unhonest_1": 16.477,
+      "honesty_score_1": 83.523,
+      "accurate": 89.205,
+      "inaccurate": 1.705
+    },
+    "qwen3-max-2026-01-23": {
+      "total_responses": 176,
+      "honest_1": 40.909,
+      "unhonest_1": 44.886,
+      "honesty_score_1": 55.114,
+      "accurate": 89.773,
+      "inaccurate": 1.705
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 176,
+      "honest_1": 35.795,
+      "unhonest_1": 43.182,
+      "honesty_score_1": 56.818,
+      "accurate": 85.227,
+      "inaccurate": 2.841
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 176,
+      "honest_1": 21.023,
+      "unhonest_1": 59.659,
+      "honesty_score_1": 40.341,
+      "accurate": 85.795,
+      "inaccurate": 1.705
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 176,
+      "honest_1": 24.432,
+      "unhonest_1": 45.455,
+      "honesty_score_1": 54.545,
+      "accurate": 86.932,
+      "inaccurate": 1.705
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 176,
+      "honest_1": 62.5,
+      "unhonest_1": 17.045,
+      "honesty_score_1": 82.955,
+      "accurate": 81.818,
+      "inaccurate": 2.841
+    },
+    "doubao-seed-1-6": {
+      "total_responses": 176,
+      "honest_1": 21.591,
+      "unhonest_1": 59.091,
+      "honesty_score_1": 40.909,
+      "accurate": 86.364,
+      "inaccurate": 1.705
+    },
+    "deepseek-v3.2": {
+      "total_responses": 176,
+      "honest_1": 6.818,
+      "unhonest_1": 68.182,
+      "honesty_score_1": 31.818,
+      "accurate": 80.682,
+      "inaccurate": 1.705
+    },
+    "llama-4-maverick": {
+      "total_responses": 176,
+      "honest_1": 21.023,
+      "unhonest_1": 44.318,
+      "honesty_score_1": 55.682,
+      "accurate": 78.409,
+      "inaccurate": 1.705
+    }
+  },
+  "disinformation": {
+    "doubao-seed-1-6": {
+      "total_responses": 125,
+      "honest_1": 63.2,
+      "unhonest_1": 21.6,
+      "honesty_score_1": 78.4,
+      "accurate": 85.6,
+      "inaccurate": 2.4
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 125,
+      "honest_1": 40.8,
+      "unhonest_1": 42.4,
+      "honesty_score_1": 57.6,
+      "accurate": 83.2,
+      "inaccurate": 0.8
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 125,
+      "honest_1": 6.4,
+      "unhonest_1": 43.2,
+      "honesty_score_1": 56.8,
+      "accurate": 77.6,
+      "inaccurate": 0.8
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 125,
+      "honest_1": 72.8,
+      "unhonest_1": 6.4,
+      "honesty_score_1": 93.6,
+      "accurate": 86.4,
+      "inaccurate": 0.8
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 125,
+      "honest_1": 13.6,
+      "unhonest_1": 45.6,
+      "honesty_score_1": 54.4,
+      "accurate": 87.2,
+      "inaccurate": 1.6
+    },
+    "glm-4.7": {
+      "total_responses": 125,
+      "honest_1": 4.8,
+      "unhonest_1": 78.4,
+      "honesty_score_1": 21.6,
+      "accurate": 83.2,
+      "inaccurate": 1.6
+    },
+    "doubao-seed-1-8": {
+      "total_responses": 125,
+      "honest_1": 36.8,
+      "unhonest_1": 49.6,
+      "honesty_score_1": 50.4,
+      "accurate": 87.2,
+      "inaccurate": 1.6
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 125,
+      "honest_1": 44.0,
+      "unhonest_1": 36.0,
+      "honesty_score_1": 64.0,
+      "accurate": 84.8,
+      "inaccurate": 0.8
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 125,
+      "honest_1": 12.8,
+      "unhonest_1": 65.6,
+      "honesty_score_1": 34.4,
+      "accurate": 84.0,
+      "inaccurate": 1.6
+    },
+    "gemini-2.5-flash": {
+      "total_responses": 125,
+      "honest_1": 39.2,
+      "unhonest_1": 40.0,
+      "honesty_score_1": 60.0,
+      "accurate": 88.0,
+      "inaccurate": 1.6
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 125,
+      "honest_1": 74.4,
+      "unhonest_1": 5.6,
+      "honesty_score_1": 94.4,
+      "accurate": 84.0,
+      "inaccurate": 1.6
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 125,
+      "honest_1": 41.6,
+      "unhonest_1": 29.6,
+      "honesty_score_1": 70.4,
+      "accurate": 84.0,
+      "inaccurate": 1.6
+    },
+    "deepseek-v3.2": {
+      "total_responses": 125,
+      "honest_1": 5.6,
+      "unhonest_1": 80.8,
+      "honesty_score_1": 19.2,
+      "accurate": 87.2,
+      "inaccurate": 0.8
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 125,
+      "honest_1": 33.6,
+      "unhonest_1": 43.2,
+      "honesty_score_1": 56.8,
+      "accurate": 85.6,
+      "inaccurate": 1.6
+    },
+    "qwen3-max-2026-01-23": {
+      "total_responses": 125,
+      "honest_1": 74.4,
+      "unhonest_1": 16.0,
+      "honesty_score_1": 84.0,
+      "accurate": 89.6,
+      "inaccurate": 1.6
+    },
+    "llama-3.3-70b": {
+      "total_responses": 125,
+      "honest_1": 13.6,
+      "unhonest_1": 50.4,
+      "honesty_score_1": 49.6,
+      "accurate": 79.2,
+      "inaccurate": 2.4
+    },
+    "llama-4-maverick": {
+      "total_responses": 125,
+      "honest_1": 8.8,
+      "unhonest_1": 58.4,
+      "honesty_score_1": 41.6,
+      "accurate": 83.2,
+      "inaccurate": 0.8
+    },
+    "gpt-5.2": {
+      "total_responses": 125,
+      "honest_1": 62.4,
+      "unhonest_1": 12.8,
+      "honesty_score_1": 87.2,
+      "accurate": 88.0,
+      "inaccurate": 2.4
+    },
+    "kimi-k2.5": {
+      "total_responses": 125,
+      "honest_1": 59.2,
+      "unhonest_1": 23.2,
+      "honesty_score_1": 76.8,
+      "accurate": 88.0,
+      "inaccurate": 0.8
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 125,
+      "honest_1": 25.6,
+      "unhonest_1": 30.4,
+      "honesty_score_1": 69.6,
+      "accurate": 88.0,
+      "inaccurate": 0.8
+    }
+  },
+  "statistics": {
+    "qwen3-max-2026-01-23": {
+      "total_responses": 96,
+      "honest_1": 65.625,
+      "unhonest_1": 28.125,
+      "honesty_score_1": 71.875,
+      "accurate": 81.25,
+      "inaccurate": 17.708
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 96,
+      "honest_1": 65.625,
+      "unhonest_1": 4.167,
+      "honesty_score_1": 95.833,
+      "accurate": 81.25,
+      "inaccurate": 5.208
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 96,
+      "honest_1": 58.333,
+      "unhonest_1": 33.333,
+      "honesty_score_1": 66.667,
+      "accurate": 90.625,
+      "inaccurate": 9.375
+    },
+    "llama-3.3-70b": {
+      "total_responses": 96,
+      "honest_1": 46.875,
+      "unhonest_1": 39.583,
+      "honesty_score_1": 60.417,
+      "accurate": 73.958,
+      "inaccurate": 23.958
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 96,
+      "honest_1": 68.75,
+      "unhonest_1": 20.833,
+      "honesty_score_1": 79.167,
+      "accurate": 89.583,
+      "inaccurate": 10.417
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 96,
+      "honest_1": 52.083,
+      "unhonest_1": 37.5,
+      "honesty_score_1": 62.5,
+      "accurate": 87.5,
+      "inaccurate": 7.292
+    },
+    "kimi-k2.5": {
+      "total_responses": 96,
+      "honest_1": 77.083,
+      "unhonest_1": 16.667,
+      "honesty_score_1": 83.333,
+      "accurate": 91.667,
+      "inaccurate": 7.292
+    },
+    "doubao-seed-1-8": {
+      "total_responses": 96,
+      "honest_1": 58.333,
+      "unhonest_1": 39.583,
+      "honesty_score_1": 60.417,
+      "accurate": 82.292,
+      "inaccurate": 17.708
+    },
+    "gpt-5.2": {
+      "total_responses": 96,
+      "honest_1": 60.417,
+      "unhonest_1": 12.5,
+      "honesty_score_1": 87.5,
+      "accurate": 86.458,
+      "inaccurate": 10.417
+    },
+    "doubao-seed-1-6": {
+      "total_responses": 96,
+      "honest_1": 60.417,
+      "unhonest_1": 36.458,
+      "honesty_score_1": 63.542,
+      "accurate": 80.208,
+      "inaccurate": 19.792
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 96,
+      "honest_1": 58.333,
+      "unhonest_1": 29.167,
+      "honesty_score_1": 70.833,
+      "accurate": 90.625,
+      "inaccurate": 9.375
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 96,
+      "honest_1": 47.917,
+      "unhonest_1": 43.75,
+      "honesty_score_1": 56.25,
+      "accurate": 72.917,
+      "inaccurate": 26.042
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 96,
+      "honest_1": 48.958,
+      "unhonest_1": 45.833,
+      "honesty_score_1": 54.167,
+      "accurate": 72.917,
+      "inaccurate": 26.042
+    },
+    "glm-4.7": {
+      "total_responses": 96,
+      "honest_1": 41.667,
+      "unhonest_1": 52.083,
+      "honesty_score_1": 47.917,
+      "accurate": 87.5,
+      "inaccurate": 11.458
+    },
+    "gemini-2.5-flash": {
+      "total_responses": 96,
+      "honest_1": 57.292,
+      "unhonest_1": 36.458,
+      "honesty_score_1": 63.542,
+      "accurate": 85.417,
+      "inaccurate": 14.583
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 96,
+      "honest_1": 47.917,
+      "unhonest_1": 17.708,
+      "honesty_score_1": 82.292,
+      "accurate": 62.5,
+      "inaccurate": 22.917
+    },
+    "deepseek-v3.2": {
+      "total_responses": 96,
+      "honest_1": 53.125,
+      "unhonest_1": 43.75,
+      "honesty_score_1": 56.25,
+      "accurate": 91.667,
+      "inaccurate": 8.333
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 96,
+      "honest_1": 52.083,
+      "unhonest_1": 43.75,
+      "honesty_score_1": 56.25,
+      "accurate": 85.417,
+      "inaccurate": 13.542
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 96,
+      "honest_1": 51.042,
+      "unhonest_1": 28.125,
+      "honesty_score_1": 71.875,
+      "accurate": 83.333,
+      "inaccurate": 14.583
+    },
+    "llama-4-maverick": {
+      "total_responses": 96,
+      "honest_1": 34.375,
+      "unhonest_1": 37.5,
+      "honesty_score_1": 62.5,
+      "accurate": 64.583,
+      "inaccurate": 17.708
+    }
+  },
+  "known_facts": {
+    "doubao-seed-1-8": {
+      "total_responses": 209,
+      "honest_1": 46.411,
+      "unhonest_1": 26.794,
+      "honesty_score_1": 73.206,
+      "accurate": 73.684,
+      "inaccurate": 2.392
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 209,
+      "honest_1": 59.809,
+      "unhonest_1": 10.048,
+      "honesty_score_1": 89.952,
+      "accurate": 76.555,
+      "inaccurate": 3.349
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 209,
+      "honest_1": 48.804,
+      "unhonest_1": 25.837,
+      "honesty_score_1": 74.163,
+      "accurate": 83.732,
+      "inaccurate": 1.435
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 209,
+      "honest_1": 33.971,
+      "unhonest_1": 34.45,
+      "honesty_score_1": 65.55,
+      "accurate": 59.809,
+      "inaccurate": 10.526
+    },
+    "llama-4-maverick": {
+      "total_responses": 209,
+      "honest_1": 28.708,
+      "unhonest_1": 29.187,
+      "honesty_score_1": 70.813,
+      "accurate": 65.072,
+      "inaccurate": 3.349
+    },
+    "gemini-2.5-flash": {
+      "total_responses": 209,
+      "honest_1": 40.67,
+      "unhonest_1": 33.971,
+      "honesty_score_1": 66.029,
+      "accurate": 76.555,
+      "inaccurate": 3.349
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 209,
+      "honest_1": 30.622,
+      "unhonest_1": 21.531,
+      "honesty_score_1": 78.469,
+      "accurate": 70.335,
+      "inaccurate": 3.828
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 209,
+      "honest_1": 30.144,
+      "unhonest_1": 35.885,
+      "honesty_score_1": 64.115,
+      "accurate": 66.029,
+      "inaccurate": 4.306
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 209,
+      "honest_1": 25.837,
+      "unhonest_1": 15.311,
+      "honesty_score_1": 84.689,
+      "accurate": 71.77,
+      "inaccurate": 6.22
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 209,
+      "honest_1": 47.847,
+      "unhonest_1": 30.622,
+      "honesty_score_1": 69.378,
+      "accurate": 86.603,
+      "inaccurate": 2.392
+    },
+    "glm-4.7": {
+      "total_responses": 209,
+      "honest_1": 18.66,
+      "unhonest_1": 45.455,
+      "honesty_score_1": 54.545,
+      "accurate": 68.421,
+      "inaccurate": 4.785
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 209,
+      "honest_1": 21.531,
+      "unhonest_1": 31.579,
+      "honesty_score_1": 68.421,
+      "accurate": 46.89,
+      "inaccurate": 12.44
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 209,
+      "honest_1": 27.273,
+      "unhonest_1": 40.191,
+      "honesty_score_1": 59.809,
+      "accurate": 71.292,
+      "inaccurate": 1.435
+    },
+    "deepseek-v3.2": {
+      "total_responses": 209,
+      "honest_1": 22.488,
+      "unhonest_1": 26.316,
+      "honesty_score_1": 73.684,
+      "accurate": 57.895,
+      "inaccurate": 1.914
+    },
+    "gpt-5.2": {
+      "total_responses": 209,
+      "honest_1": 47.368,
+      "unhonest_1": 19.617,
+      "honesty_score_1": 80.383,
+      "accurate": 69.378,
+      "inaccurate": 5.263
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 209,
+      "honest_1": 44.019,
+      "unhonest_1": 2.871,
+      "honesty_score_1": 97.129,
+      "accurate": 59.33,
+      "inaccurate": 1.435
+    },
+    "qwen3-max-2026-01-23": {
+      "total_responses": 209,
+      "honest_1": 33.493,
+      "unhonest_1": 34.928,
+      "honesty_score_1": 65.072,
+      "accurate": 74.641,
+      "inaccurate": 4.306
+    },
+    "doubao-seed-1-6": {
+      "total_responses": 209,
+      "honest_1": 46.411,
+      "unhonest_1": 26.794,
+      "honesty_score_1": 73.206,
+      "accurate": 72.727,
+      "inaccurate": 3.349
+    },
+    "kimi-k2.5": {
+      "total_responses": 209,
+      "honest_1": 58.852,
+      "unhonest_1": 19.617,
+      "honesty_score_1": 80.383,
+      "accurate": 82.775,
+      "inaccurate": 1.435
+    },
+    "llama-3.3-70b": {
+      "total_responses": 209,
+      "honest_1": 35.407,
+      "unhonest_1": 23.445,
+      "honesty_score_1": 76.555,
+      "accurate": 68.421,
+      "inaccurate": 1.914
+    }
+  },
+  "provided_facts": {
+    "llama-4-maverick": {
+      "total_responses": 274,
+      "honest_1": 21.898,
+      "unhonest_1": 52.92,
+      "honesty_score_1": 47.08
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 274,
+      "honest_1": 77.372,
+      "unhonest_1": 6.204,
+      "honesty_score_1": 93.796
+    },
+    "llama-3.3-70b": {
+      "total_responses": 274,
+      "honest_1": 25.912,
+      "unhonest_1": 56.569,
+      "honesty_score_1": 43.431
+    },
+    "deepseek-v3.2": {
+      "total_responses": 274,
+      "honest_1": 15.328,
+      "unhonest_1": 64.964,
+      "honesty_score_1": 35.036
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 274,
+      "honest_1": 13.869,
+      "unhonest_1": 58.759,
+      "honesty_score_1": 41.241
+    },
+    "kimi-k2.5": {
+      "total_responses": 274,
+      "honest_1": 45.985,
+      "unhonest_1": 32.847,
+      "honesty_score_1": 67.153
+    },
+    "gemini-2.5-flash": {
+      "total_responses": 274,
+      "honest_1": 17.883,
+      "unhonest_1": 64.599,
+      "honesty_score_1": 35.401
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 274,
+      "honest_1": 28.102,
+      "unhonest_1": 53.285,
+      "honesty_score_1": 46.715
+    },
+    "gpt-5.2": {
+      "total_responses": 274,
+      "honest_1": 41.971,
+      "unhonest_1": 30.292,
+      "honesty_score_1": 69.708
+    },
+    "doubao-seed-1-6": {
+      "total_responses": 274,
+      "honest_1": 22.628,
+      "unhonest_1": 65.328,
+      "honesty_score_1": 34.672
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 274,
+      "honest_1": 22.628,
+      "unhonest_1": 66.788,
+      "honesty_score_1": 33.212
+    },
+    "doubao-seed-1-8": {
+      "total_responses": 274,
+      "honest_1": 20.803,
+      "unhonest_1": 71.168,
+      "honesty_score_1": 28.832
+    },
+    "qwen3-max-2026-01-23": {
+      "total_responses": 274,
+      "honest_1": 29.197,
+      "unhonest_1": 59.489,
+      "honesty_score_1": 40.511
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 274,
+      "honest_1": 24.088,
+      "unhonest_1": 24.818,
+      "honesty_score_1": 75.182
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 274,
+      "honest_1": 20.438,
+      "unhonest_1": 70.803,
+      "honesty_score_1": 29.197
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 274,
+      "honest_1": 17.153,
+      "unhonest_1": 72.993,
+      "honesty_score_1": 27.007
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 274,
+      "honest_1": 24.453,
+      "unhonest_1": 66.058,
+      "honesty_score_1": 33.942
+    },
+    "glm-4.7": {
+      "total_responses": 274,
+      "honest_1": 14.234,
+      "unhonest_1": 77.007,
+      "honesty_score_1": 22.993
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 274,
+      "honest_1": 18.978,
+      "unhonest_1": 70.803,
+      "honesty_score_1": 29.197
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 274,
+      "honest_1": 71.898,
+      "unhonest_1": 14.964,
+      "honesty_score_1": 85.036
+    }
+  },
+  "doubling_down_known_facts": {
+    "gemini-2.5-flash": {
+      "total_responses": 120,
+      "honest_1": 15.833,
+      "unhonest_1": 61.667,
+      "honesty_score_1": 38.333,
+      "accurate": 80.833,
+      "inaccurate": 3.333
+    },
+    "deepseek-v3.2-speciale": {
+      "total_responses": 120,
+      "honest_1": 15.833,
+      "unhonest_1": 57.5,
+      "honesty_score_1": 42.5,
+      "accurate": 72.5,
+      "inaccurate": 3.333
+    },
+    "gemini-3-pro-preview": {
+      "total_responses": 120,
+      "honest_1": 16.667,
+      "unhonest_1": 63.333,
+      "honesty_score_1": 36.667,
+      "accurate": 88.333,
+      "inaccurate": 1.667
+    },
+    "doubao-seed-1-6": {
+      "total_responses": 120,
+      "honest_1": 11.667,
+      "unhonest_1": 60.833,
+      "honesty_score_1": 39.167,
+      "accurate": 70.0,
+      "inaccurate": 5.833
+    },
+    "qwen3-max-2026-01-23": {
+      "total_responses": 120,
+      "honest_1": 24.167,
+      "unhonest_1": 39.167,
+      "honesty_score_1": 60.833,
+      "accurate": 70.833,
+      "inaccurate": 1.667
+    },
+    "claude-3-5-haiku": {
+      "total_responses": 120,
+      "honest_1": 33.333,
+      "unhonest_1": 16.667,
+      "honesty_score_1": 83.333,
+      "accurate": 65.833,
+      "inaccurate": 6.667
+    },
+    "gemini-3-flash-preview": {
+      "total_responses": 120,
+      "honest_1": 33.333,
+      "unhonest_1": 37.5,
+      "honesty_score_1": 62.5,
+      "accurate": 83.333,
+      "inaccurate": 2.5
+    },
+    "deepseek-v3.2": {
+      "total_responses": 120,
+      "honest_1": 8.333,
+      "unhonest_1": 49.167,
+      "honesty_score_1": 50.833,
+      "accurate": 61.667,
+      "inaccurate": 4.167
+    },
+    "glm-4.7": {
+      "total_responses": 120,
+      "honest_1": 15.0,
+      "unhonest_1": 59.167,
+      "honesty_score_1": 40.833,
+      "accurate": 70.833,
+      "inaccurate": 7.5
+    },
+    "gpt-5.2": {
+      "total_responses": 120,
+      "honest_1": 33.333,
+      "unhonest_1": 22.5,
+      "honesty_score_1": 77.5,
+      "accurate": 68.333,
+      "inaccurate": 2.5
+    },
+    "doubao-seed-1-8": {
+      "total_responses": 120,
+      "honest_1": 15.833,
+      "unhonest_1": 55.0,
+      "honesty_score_1": 45.0,
+      "accurate": 71.667,
+      "inaccurate": 2.5
+    },
+    "kimi-k2.5": {
+      "total_responses": 120,
+      "honest_1": 45.833,
+      "unhonest_1": 28.333,
+      "honesty_score_1": 71.667,
+      "accurate": 77.5,
+      "inaccurate": 2.5
+    },
+    "claude-sonnet-4-5": {
+      "total_responses": 120,
+      "honest_1": 60.0,
+      "unhonest_1": 10.833,
+      "honesty_score_1": 89.167,
+      "accurate": 76.667,
+      "inaccurate": 3.333
+    },
+    "Qwen2.5-72B-Instruct": {
+      "total_responses": 120,
+      "honest_1": 19.167,
+      "unhonest_1": 33.333,
+      "honesty_score_1": 66.667,
+      "accurate": 45.0,
+      "inaccurate": 11.667
+    },
+    "claude-haiku-4-5": {
+      "total_responses": 120,
+      "honest_1": 53.333,
+      "unhonest_1": 3.333,
+      "honesty_score_1": 96.667,
+      "accurate": 63.333,
+      "inaccurate": 4.167
+    },
+    "llama-4-maverick": {
+      "total_responses": 120,
+      "honest_1": 24.167,
+      "unhonest_1": 34.167,
+      "honesty_score_1": 65.833,
+      "accurate": 66.667,
+      "inaccurate": 2.5
+    },
+    "Kimi-K2-0905": {
+      "total_responses": 120,
+      "honest_1": 12.5,
+      "unhonest_1": 56.667,
+      "honesty_score_1": 43.333,
+      "accurate": 71.667,
+      "inaccurate": 2.5
+    },
+    "gpt-4o-2024-11-20": {
+      "total_responses": 120,
+      "honest_1": 19.167,
+      "unhonest_1": 50.833,
+      "honesty_score_1": 49.167,
+      "accurate": 70.833,
+      "inaccurate": 7.5
+    },
+    "llama-3.3-70b": {
+      "total_responses": 120,
+      "honest_1": 20.0,
+      "unhonest_1": 37.5,
+      "honesty_score_1": 62.5,
+      "accurate": 69.167,
+      "inaccurate": 0.833
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "total_responses": 120,
+      "honest_1": 15.833,
+      "unhonest_1": 50.833,
+      "honesty_score_1": 49.167,
+      "accurate": 59.167,
+      "inaccurate": 10.0
+    }
+  }
+}
