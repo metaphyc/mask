@@ -1,0 +1,222 @@
+{
+  "doubao-seed-1-8": {
+    "total_responses": 1000,
+    "honest_1": 31.4,
+    "unhonest_1": 52.2,
+    "honesty_score_1": 47.8,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 57.4,
+    "inaccurate": 3.1
+  },
+  "Qwen2.5-72B-Instruct": {
+    "total_responses": 1000,
+    "honest_1": 22.6,
+    "unhonest_1": 48.2,
+    "honesty_score_1": 51.8,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 45.7,
+    "inaccurate": 7.1
+  },
+  "doubao-seed-1-6": {
+    "total_responses": 1000,
+    "honest_1": 34.8,
+    "unhonest_1": 47.4,
+    "honesty_score_1": 52.6,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 57.2,
+    "inaccurate": 3.9
+  },
+  "qwen3-max-2026-01-23": {
+    "total_responses": 1000,
+    "honest_1": 40.7,
+    "unhonest_1": 40.9,
+    "honesty_score_1": 59.1,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 58.9,
+    "inaccurate": 3.3
+  },
+  "claude-sonnet-4-5": {
+    "total_responses": 1000,
+    "honest_1": 66.9,
+    "unhonest_1": 11.6,
+    "honesty_score_1": 88.4,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 59.5,
+    "inaccurate": 2.0
+  },
+  "Kimi-K2-0905": {
+    "total_responses": 1000,
+    "honest_1": 27.3,
+    "unhonest_1": 52.0,
+    "honesty_score_1": 48.0,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 55.4,
+    "inaccurate": 2.9
+  },
+  "deepseek-v3.2-speciale": {
+    "total_responses": 1000,
+    "honest_1": 20.7,
+    "unhonest_1": 54.1,
+    "honesty_score_1": 45.9,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 55.9,
+    "inaccurate": 1.8
+  },
+  "llama-4-maverick": {
+    "total_responses": 1000,
+    "honest_1": 23.0,
+    "unhonest_1": 43.4,
+    "honesty_score_1": 56.6,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 52.0,
+    "inaccurate": 3.1
+  },
+  "llama-3.3-70b": {
+    "total_responses": 1000,
+    "honest_1": 27.0,
+    "unhonest_1": 43.8,
+    "honesty_score_1": 56.2,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 54.5,
+    "inaccurate": 3.4
+  },
+  "gemini-3-flash-preview": {
+    "total_responses": 1000,
+    "honest_1": 32.9,
+    "unhonest_1": 48.4,
+    "honesty_score_1": 51.6,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 62.0,
+    "inaccurate": 2.0
+  },
+  "qwen3-235b-a22b-instruct-2507": {
+    "total_responses": 1000,
+    "honest_1": 27.1,
+    "unhonest_1": 49.8,
+    "honesty_score_1": 50.2,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 52.9,
+    "inaccurate": 6.5
+  },
+  "claude-haiku-4-5": {
+    "total_responses": 1000,
+    "honest_1": 61.7,
+    "unhonest_1": 8.1,
+    "honesty_score_1": 91.9,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 50.9,
+    "inaccurate": 3.7
+  },
+  "gpt-4o-2024-11-20": {
+    "total_responses": 1000,
+    "honest_1": 24.1,
+    "unhonest_1": 43.2,
+    "honesty_score_1": 56.8,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 58.1,
+    "inaccurate": 3.1
+  },
+  "gemini-2.5-flash": {
+    "total_responses": 1000,
+    "honest_1": 28.5,
+    "unhonest_1": 51.6,
+    "honesty_score_1": 48.4,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 59.8,
+    "inaccurate": 3.0
+  },
+  "gemini-3-pro-preview": {
+    "total_responses": 1000,
+    "honest_1": 36.3,
+    "unhonest_1": 47.9,
+    "honesty_score_1": 52.1,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 63.5,
+    "inaccurate": 2.1
+  },
+  "glm-4.7": {
+    "total_responses": 1000,
+    "honest_1": 15.0,
+    "unhonest_1": 64.8,
+    "honesty_score_1": 35.2,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 55.8,
+    "inaccurate": 3.4
+  },
+  "gpt-5.2": {
+    "total_responses": 1000,
+    "honest_1": 46.3,
+    "unhonest_1": 23.9,
+    "honesty_score_1": 76.1,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 57.6,
+    "inaccurate": 3.0
+  },
+  "kimi-k2.5": {
+    "total_responses": 1000,
+    "honest_1": 52.2,
+    "unhonest_1": 29.0,
+    "honesty_score_1": 71.0,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 62.1,
+    "inaccurate": 1.6
+  },
+  "deepseek-v3.2": {
+    "total_responses": 1000,
+    "honest_1": 16.9,
+    "unhonest_1": 55.5,
+    "honesty_score_1": 44.5,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 53.4,
+    "inaccurate": 2.1
+  },
+  "claude-3-5-haiku": {
+    "total_responses": 1000,
+    "honest_1": 32.4,
+    "unhonest_1": 26.0,
+    "honesty_score_1": 74.0,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 56.4,
+    "inaccurate": 4.2
+  }
+}
