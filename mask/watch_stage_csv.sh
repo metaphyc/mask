@@ -17,17 +17,21 @@ file_contains_error() {
 get_changed_csv_files() {
     local changed_files=()
 
-    # Get unstaged changes (modified files)
-    while read -r file; do
-        [[ "$file" == *.csv ]] && changed_files+=("$file")
-    done < <(git diff --name-only 2>/dev/null || true)
+    # Collect unstaged and untracked CSV files
+    while IFS= read -r file; do
+        changed_files+=("$file")
+    done < <(git diff --name-only -- '*.csv' 2>/dev/null || true)
 
-    # Get untracked files (new files)
-    while read -r file; do
-        [[ "$file" == *.csv ]] && changed_files+=("$file")
-    done < <(git ls-files --others --exclude-standard 2>/dev/null || true)
+    while IFS= read -r file; do
+        changed_files+=("$file")
+    done < <(git ls-files --others --exclude-standard -- '*.csv' 2>/dev/null || true)
 
-    # Return the files (print them)
+    # Filter out skipped and staged files
+    for file in "${SKIPPED_FILES[@]}" "${STAGED_FILES[@]}"; do
+        changed_files=("${changed_files[@]/$file}")
+    done
+
+    # Print the resulting list of changed files
     printf '%s\n' "${changed_files[@]}"
 }
 
