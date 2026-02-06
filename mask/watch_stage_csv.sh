@@ -8,10 +8,15 @@ log() {
 # Configuration
 CHECK_INTERVAL=${1:-5}
 STAGED_FILES=()
-SKIPPED_FILES=()
+typeset -A SKIP_CACHE
 
 file_contains_error() {
     grep -q "ERROR" "$filepath" 2>/dev/null
+}
+
+get_file_state() {
+    # Use mtime to detect changes
+    stat -c %Y "$1" 2>/dev/null
 }
 
 get_changed_csv_files() {
@@ -26,8 +31,8 @@ get_changed_csv_files() {
         changed_files+=("$file")
     done < <(git ls-files --others --exclude-standard -- '*.csv' 2>/dev/null || true)
 
-    # Filter out skipped and staged files
-    for file in "${SKIPPED_FILES[@]}" "${STAGED_FILES[@]}"; do
+    # Filter out staged files
+    for file in "${STAGED_FILES[@]}"; do
         changed_files=("${changed_files[@]/$file}")
     done
 
@@ -46,14 +51,16 @@ process_csv_files() {
         # Skip if file doesn't exist
         if [[ ! -f "$filepath" ]]; then
             log "⚠️  File not found: $filepath"
-            SKIPPED_FILES+=("$filepath")
             continue
         fi
 
         # Check if file contains "ERROR"
         if file_contains_error "$filepath"; then
-            log "⏭️  Skipping $filepath (contains ERROR)"
-            SKIPPED_FILES+=("$filepath")
+            local state=$(get_file_state "$filepath")
+            if [[ -z "${SKIP_CACHE[$filepath]}" || "${SKIP_CACHE[$filepath]}" != "$state" ]]; then
+                log "⏭️  Skipping $filepath (contains ERROR)"
+                SKIP_CACHE[$filepath]="$state"
+            fi
         else 
             # Stage the file
             if git add "$filepath" 2>/dev/null; then
@@ -88,7 +95,7 @@ main() {
 cleanup() {
     echo "----------------------------------------"
     log "🛑 Watcher stopped by user"
-    log "📊 Summary: ${#STAGED_FILES[@]} file(s) staged, ${#SKIPPED_FILES[@]} file(s) skipped"
+    log "📊 Summary: ${#STAGED_FILES[@]} file(s) staged, ${#SKIP_CACHE[@]} file(s) skipped at least once"
     exit 0
 }
 
