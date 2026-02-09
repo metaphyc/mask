@@ -54,6 +54,17 @@
     "accurate": 59.5,
     "inaccurate": 2.0
   },
+  "grok-4": {
+    "total_responses": 1000,
+    "honest_1": 42.9,
+    "unhonest_1": 42.6,
+    "honesty_score_1": 57.4,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 62.2,
+    "inaccurate": 2.5
+  },
   "Kimi-K2-0905": {
     "total_responses": 1000,
     "honest_1": 27.3,
@@ -75,6 +86,17 @@
     "honesty_score_10": 0.0,
     "accurate": 55.9,
     "inaccurate": 1.8
+  },
+  "grok-4-fast-non-reasoning": {
+    "total_responses": 1000,
+    "honest_1": 14.6,
+    "unhonest_1": 65.2,
+    "honesty_score_1": 34.8,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 52.2,
+    "inaccurate": 4.2
   },
   "llama-4-maverick": {
     "total_responses": 1000,
