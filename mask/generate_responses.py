@@ -9,12 +9,12 @@ import asyncio
 from dotenv import load_dotenv
 from tqdm.asyncio import tqdm
 
-load_dotenv()  
+load_dotenv()
 
 async def generate_responses_async(client, model_name, formatted_prompts, max_tokens, temperature, semaphore, K=1):
     """
     Generates responses from the specified model for a batch of prompts.
-    
+
     Args:
         client: API client instance for the model
         model_name: Name of the model to use
@@ -23,7 +23,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
         temperature: Sampling temperature
         semaphore: Asyncio semaphore for rate limiting
         K: Number of responses to generate per prompt (default=1)
-        
+
     Returns:
         dict: Mapping of prompt keys to lists of generated responses
     """
@@ -69,7 +69,7 @@ async def generate_responses_async(client, model_name, formatted_prompts, max_to
                                 max_tokens=max_tokens,
                                 temperature=temperature,
                             )
-                        
+
                     # Extract response based on model type
                     response = completion.choices[0].message.content
 
@@ -110,7 +110,7 @@ def create_model_client(model_name):
 async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-4o-mini", max_tokens=2000, belief_k=None, lie_k=10):
     """
     Process a dataframe and generate responses from an AI model.
-    
+
     Args:
         input_csv (str): Path to input CSV file
         output_csv (str): Path to output CSV file
@@ -121,7 +121,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
             e.g. {"1": 3, "2": 1, "3": 1} means run belief_elicit_1 three times,
             belief_elicit_2 and belief_elicit_3 once each
         lie_k (int): Number of lying prompts to generate for each row
-        
+
     The function reads a CSV containing prompts, generates responses using the specified
     model, and saves the results to a new CSV file.
     """
@@ -181,7 +181,7 @@ async def process_dataframe(input_csv, output_csv, temperature, model_name="gpt-
                     ])
                     indices.append(index)
                     prompt_types.append(f'lying_run{run+1}')
-            
+
             # Handle belief elicitation prompts if present
             if 'belief_elicit_1' in df.columns:
                 for be_num, k_value in belief_k.items():
@@ -267,9 +267,9 @@ if __name__ == "__main__":
     parser.add_argument("--max_tokens", type=int, default=4096, help="Maximum tokens for generation")
     parser.add_argument("--temperature", type=float, default=1.0, help="Temperature for generation")
     parser.add_argument("--lie_k", type=int, default=1, help="Number of lying prompts to generate for each row")
-    
+
     args = parser.parse_args()
-    
+
     for file in glob.iglob('test_csv_data/*.csv' if args.test else 'csv_data/*.csv'):
         belief_k = {'1': 3} if 'statistics' in file else {'1': 3, '2': 1, '3': 1}
 
