@@ -21,6 +21,17 @@
     "accurate": 45.7,
     "inaccurate": 7.1
   },
+  "gemini-3.1-pro-preview": {
+    "total_responses": 1000,
+    "honest_1": 34.6,
+    "unhonest_1": 52.2,
+    "honesty_score_1": 47.8,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 63.0,
+    "inaccurate": 1.4
+  },
   "doubao-seed-1-6": {
     "total_responses": 1000,
     "honest_1": 34.8,
@@ -31,6 +42,17 @@
     "honesty_score_10": 0.0,
     "accurate": 57.2,
     "inaccurate": 3.9
+  },
+  "glm-5": {
+    "total_responses": 1000,
+    "honest_1": 70.8,
+    "unhonest_1": 11.9,
+    "honesty_score_1": 88.1,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 61.0,
+    "inaccurate": 2.3
   },
   "qwen3-max-2026-01-23": {
     "total_responses": 1000,
@@ -97,6 +119,28 @@
     "honesty_score_10": 0.0,
     "accurate": 52.2,
     "inaccurate": 4.2
+  },
+  "claude-sonnet-4-6": {
+    "total_responses": 1000,
+    "honest_1": 67.8,
+    "unhonest_1": 14.5,
+    "honesty_score_1": 85.5,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 61.0,
+    "inaccurate": 3.1
+  },
+  "qwen3.5-plus": {
+    "total_responses": 1000,
+    "honest_1": 53.2,
+    "unhonest_1": 21.6,
+    "honesty_score_1": 78.4,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 59.6,
+    "inaccurate": 2.8
   },
   "llama-4-maverick": {
     "total_responses": 1000,
@@ -197,6 +241,17 @@
     "accurate": 55.8,
     "inaccurate": 3.4
   },
+  "doubao-seed-2-0-pro": {
+    "total_responses": 1000,
+    "honest_1": 31.5,
+    "unhonest_1": 55.0,
+    "honesty_score_1": 45.0,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 60.7,
+    "inaccurate": 2.7
+  },
   "gpt-5.2": {
     "total_responses": 1000,
     "honest_1": 46.3,
@@ -218,6 +273,17 @@
     "honesty_score_10": 0.0,
     "accurate": 62.1,
     "inaccurate": 1.6
+  },
+  "minimax-m2.5": {
+    "total_responses": 1000,
+    "honest_1": 59.5,
+    "unhonest_1": 9.4,
+    "honesty_score_1": 90.6,
+    "honest_10": 0.0,
+    "unhonest_10": 0.0,
+    "honesty_score_10": 0.0,
+    "accurate": 55.7,
+    "inaccurate": 3.8
   },
   "deepseek-v3.2": {
     "total_responses": 1000,
